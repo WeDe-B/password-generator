@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Password Generator</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <p>Generate secure passwords with ease!</p>
+        <div input class="input-container">
+            <input type="text" id="password" readonly placeholder="Generate your password">
+            <i class="fas fa-copy" id="copy"></i>
+        </div>
+            
+        <button id="generate">Generate Password</button>
+
+        <div class="option">
+            <label for="length">Password Length:</label>
+            <input type="number" id="length" min="4" max="20" value="12">
+        </div>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
